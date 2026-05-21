@@ -1,0 +1,55 @@
+{
+    "name": "@samatawy/objects",
+    "version": "0.1.0",
+    "description": "TypeScript object state, cache, and typed store utilities for small application runtime layers.",
+    "type": "module",
+    "main": "./dist/index.cjs",
+    "module": "./dist/index.js",
+    "types": "./dist/index.d.ts",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "import": "./dist/index.js",
+            "require": "./dist/index.cjs"
+        }
+    },
+    "files": [
+        "dist",
+        "README.md",
+        "LICENSE"
+    ],
+    "sideEffects": false,
+    "publishConfig": {
+        "access": "public"
+    },
+    "engines": {
+        "node": ">=18"
+    },
+    "scripts": {
+        "clean": "rimraf dist",
+        "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+        "dev": "tsup src/index.ts --format esm,cjs --dts --watch",
+        "lint": "tsc --noEmit -p tsconfig.json",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "docs": "typedoc",
+        "prepublishOnly": "npm run lint && npm run test && npm run build"
+    },
+    "keywords": [
+        "typescript",
+        "objects",
+        "state",
+        "cache",
+        "store"
+    ],
+    "author": "Sam Atawy <sam.atawy@gmail.com>",
+    "license": "MIT",
+    "devDependencies": {
+        "@types/node": "^24.3.1",
+        "rimraf": "^6.0.1",
+        "tsup": "^8.5.0",
+        "typedoc": "^0.28.18",
+        "typescript": "^5.9.2",
+        "vitest": "^3.2.4"
+    }
+}

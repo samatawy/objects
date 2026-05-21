@@ -1,0 +1,29 @@
+{
+    "$schema": "https://typedoc.org/schema.json",
+    "entryPoints": [
+        "src/index.ts"
+    ],
+    "projectDocuments": [
+        "help/how-to/index.md",
+        "help/examples/index.md",
+        "help/reference/index.md"
+    ],
+    "tsconfig": "tsconfig.json",
+    "out": "docs",
+    "readme": "help/index.md",
+    "cleanOutputDir": true,
+    "excludePrivate": true,
+    "excludeInternal": true,
+    "searchInDocuments": true,
+    "navigation": {
+        "includeCategories": true,
+        "includeGroups": true,
+        "includeFolders": true,
+        "excludeReferences": false
+    },
+    "sort": [
+        "documents-first",
+        "source-order"
+    ],
+    "sortEntryPoints": false
+}
