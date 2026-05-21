@@ -40,10 +40,22 @@
         "objects",
         "state",
         "cache",
-        "store"
+        "store",
+        "object-store",
+        "state-management",
+        "in-memory-cache",
+        "typed-store"
     ],
     "author": "Sam Atawy <sam.atawy@gmail.com>",
     "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/samatawy/objects.git"
+    },
+    "bugs": {
+        "url": "https://github.com/samatawy/objects/issues"
+    },
+    "homepage": "https://samatawy.github.io/objects/",
     "devDependencies": {
         "@types/node": "^24.3.1",
         "rimraf": "^6.0.1",
